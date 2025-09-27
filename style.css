@@ -1,0 +1,99 @@
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body and font */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  text-align: center;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #4caf50;
+  color: white;
+  padding: 30px 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* Search section */
+.search-section {
+  margin: 30px 0;
+}
+
+#searchInput {
+  padding: 12px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#searchBtn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.3s;
+}
+
+#searchBtn:hover {
+  background-color: #45a049;
+}
+
+/* Results section */
+#results {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.result-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin: 15px;
+  max-width: 450px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.result-card:hover {
+  transform: scale(1.03);
+}
+
+.result-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.result-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.result-card p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #555;
+}
